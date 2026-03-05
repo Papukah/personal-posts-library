@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Post Library</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>პერსონალური პოსტების ბიბლიოთეკა</h1>
+
+    <div class="controls">
+        <input type="number" id="postIdInput" placeholder="ID (1-100)">
+        <button id="viewPostBtn">see post</button>
+        <button id="fetchBtn">all posts</button>
+    </div>
+
+    <div id="loading" style="display: none;">Loading...</div>
+    <div id="postsContainer"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
